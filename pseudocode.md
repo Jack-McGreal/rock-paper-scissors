@@ -17,7 +17,7 @@ let turn = prompt('whats your turn?')
 
 Part 3:
 declare a function called playround with humanChoice & computerChoice. 
-make constant humanchoice equal to gethumanchoice and make it lowercase plus 1.
+make constant humanchoice equal to gethumanchoice and make it lowercase.
 
 if humanchoice is equal to computer choice:
     return same.
@@ -33,3 +33,16 @@ else, if humanchoice is rock and computerchoice scissor:
 else, if humanchoice is scissors and computerchoice paper:
     add 1 to humanchoice;
     log rock scissors beats paper
+
+Part 4:
+declare a function called playgame.
+intialise human score and computer score to be 0.
+loop exactly 5 rounds 
+get the human choice
+get the computer choice
+call the playround function with both choices 
+if human wins add 1 to human score 
+if computer wins add 1 to computer score 
+end loop
+compare human score and computer score and announce the winner
+end function.
