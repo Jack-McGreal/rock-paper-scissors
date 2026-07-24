@@ -1,3 +1,52 @@
+let humanScore = 0;
+let computerScore = 0;
+
+const resultsDiv = document.querySelector("#results");
+
+
+const rockButton = document.querySelector('#rock');
+console.log(rockButton)
+rockButton.addEventListener("click", function() {
+const roundResult = playRound("rock", GetComputerChoice());
+if (humanScore === 5) {
+        resultsDiv.textContent = "you won";
+    }
+    else if (computerScore === 5) {
+        resultsDiv.textContent = "puter won";
+    }
+    else {
+        resultsDiv.textContent = `Result: ${roundResult}. Men: ${humanScore}. Puters: ${computerScore}`;
+    }
+});
+
+const paperButton = document.querySelector('#paper');
+paperButton.addEventListener("click", () => {
+    const roundResult = playRound("paper", GetComputerChoice());
+    if (humanScore === 5) {
+        resultsDiv.textContent = "you won";
+    }
+    else if (computerScore === 5) {
+        resultsDiv.textContent = "puter won";
+    }
+    else {
+        resultsDiv.textContent = `Result: ${roundResult}. Men: ${humanScore}. Puters: ${computerScore}`;
+    }
+});
+    
+const scissorsButton = document.querySelector("#scissors");
+scissorsButton.addEventListener("click", () => {
+    const roundResult = playRound("scissors", GetComputerChoice());
+    if (humanScore === 5) {
+        resultsDiv.textContent = "you won";
+    }
+    else if (computerScore === 5) {
+        resultsDiv.textContent = "puter won";
+    }
+    else {
+        resultsDiv.textContent = `Result: ${roundResult}. Men: ${humanScore}. Puters: ${computerScore}`;
+    }
+});
+
 function GetComputerChoice() {
     let number = Math.random()
     if (number <1/3)
@@ -9,15 +58,6 @@ function GetComputerChoice() {
 }
 /*console.log(GetComputerChoice())*/
 
-function GetHumanChoice() {
-    let turn = prompt('whats your choice?')
-    return turn;
-}
-/*console.log(GetHumanChoice())*/
-
-function playGame () {
-    let humanScore = 0;
-    let computerScore = 0;
 
 function playRound(humanSelection, computerSelection) {
     const humanChoice  = humanSelection.toLowerCase();
@@ -42,12 +82,13 @@ function playRound(humanSelection, computerSelection) {
     return 'lose';
     }
 }    
+    /*console.log(playRound(GetHumanChoice(), GetComputerChoice()));
     console.log(playRound(GetHumanChoice(), GetComputerChoice()));
     console.log(playRound(GetHumanChoice(), GetComputerChoice()));
     console.log(playRound(GetHumanChoice(), GetComputerChoice()));
-    console.log(playRound(GetHumanChoice(), GetComputerChoice()));
-    console.log(playRound(GetHumanChoice(), GetComputerChoice()));
+    console.log(playRound(GetHumanChoice(), GetComputerChoice()));*/
 
+    /*
     if (humanScore > computerScore) {
         return "you did it mate!"
     }
@@ -57,6 +98,6 @@ function playRound(humanSelection, computerSelection) {
     else {
         return "its a tie"
     }
-}
+    */
 
-console.log(playGame())
+//console.log(playGame())
